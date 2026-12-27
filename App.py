@@ -1,10 +1,8 @@
-from flask import Flask, jsonify
-import urllib.request, json
+
 
 
 from flask import Flask, jsonify, request
 import urllib.request, json
-
 app = Flask(__name__)
 
 # SUA CHAVE SECRETA - só quem pagou vai ter essa
